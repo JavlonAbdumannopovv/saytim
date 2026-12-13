@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javlon Abdumannopov — Frontend dasturchi</title>
+  <meta name="description" content="Frontend React va Next.js dasturchi, Geeks Andijan mentori. Loyihalar va aloqa.">
+  <style>
+    :root { --bg: #10131a; --card: #181c26; --line: #2a3040; --text: #e6e9f0; --muted: #9aa3b5; --accent: #00f0ff; --green: #4edea3; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 48px 0; border-top: 1px solid var(--line); }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+    h2 { font-size: 1.5rem; margin-bottom: 20px; }
+    h3 { font-size: 1.1rem; }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .hero { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 32px; padding: 72px 0 56px; }
+    .hero > div { flex: 1 1 380px; }
+    .photo { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; border: 3px solid var(--accent); }
+    .role { color: var(--green); font-weight: 600; margin: 8px 0 16px; }
+    .muted { color: var(--muted); }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .button { padding: 10px 20px; border-radius: 8px; border: 1px solid var(--accent); text-decoration: none; font-weight: 600; }
+    .button.primary { background: var(--accent); color: var(--bg); }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; }
+    .tags li { font-size: .8rem; padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+    .links { margin-top: auto; display: flex; gap: 16px; }
+    footer { padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div>
+      <h1>Javlon Abdumannopov</h1>
+      <p class="role">Frontend React &amp; Next.js dasturchi · Andijon</p>
+      <p class="muted">Geeks Andijan IT akademiyasi mentori. 100 dan ortiq o'quvchiga ta'lim berganman va 16 dan ortiq amaliy veb-loyiha qilganman.</p>
+      <div class="buttons">
+        <a class="button primary" href="#aloqa">Bog'lanish</a>
+        <a class="button" href="#loyihalar">Loyihalarni ko'rish</a>
+      </div>
+    </div>
+    <img class="photo" src="javlon.png" alt="Javlon Abdumannopov">
+  </header>
+
+  <section>
+    <h2>Texnologiyalar</h2>
+    <ul class="tags">
+      <li>React</li><li>Next.js</li><li>TypeScript</li><li>Redux</li><li>Tailwind CSS</li><li>Node.js</li><li>NestJS</li><li>MongoDB</li><li>Stripe</li>
+    </ul>
+  </section>
+
+  <section id="loyihalar">
+    <h2>Loyihalar</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Digital Uzbekistan</h3>
+        <p class="muted">Kurslar va o'quvchi kabinetiga ega ta'lim platformasi.</p>
+        <ul class="tags"><li>Next.js</li><li>NestJS</li><li>MongoDB</li></ul>
+        <p class="links"><a href="https://www.digitaluzbekistan.com">Sayt</a><a href="https://github.com/JavlonAbdumannopovv/educational-platform_client">Kod</a></p>
+      </article>
+      <article class="card">
+        <h3>Movie Streaming App</h3>
+        <p class="muted">Qidiruv va Stripe obuna to'lovlariga ega film platformasi.</p>
+        <ul class="tags"><li>Next.js</li><li>Zustand</li><li>Stripe</li></ul>
+        <p class="links"><a href="https://movie-app-javlonabdumannopov.vercel.app/">Sayt</a><a href="https://github.com/JavlonAbdumannopovv/movie-app">Kod</a></p>
+      </article>
+      <article class="card">
+        <h3>Social Link Hub</h3>
+        <p class="muted">Ijtimoiy tarmoq va portfolio havolalarini bitta sahifada jamlovchi bio-link platformasi.</p>
+        <ul class="tags"><li>Next.js</li><li>Node.js</li><li>TypeScript</li></ul>
+        <p class="links"><a href="https://link-hub-javlonabdumannopov.vercel.app/">Sayt</a><a href="https://github.com/JavlonAbdumannopovv/link-hub">Kod</a></p>
+      </article>
+      <article class="card">
+        <h3>Success Academy</h3>
+        <p class="muted">O'quv markazi uchun ta'lim platformasi, Storybook va Jest testlari bilan.</p>
+        <ul class="tags"><li>Next.js</li><li>Redux</li><li>Jest</li></ul>
+        <p class="links"><a href="https://success-academy.vercel.app/">Sayt</a><a href="https://github.com/JavlonAbdumannopovv/success-academy">Kod</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="aloqa">
+    <h2>Aloqa</h2>
+    <p class="muted">Loyihalar va hamkorlik uchun ochiqman.</p>
+    <div class="buttons">
+      <a class="button primary" href="https://t.me/javlonabdumannopov">Telegram</a>
+      <a class="button" href="mailto:javlonabdumannopovv@gmail.com">Email</a>
+      <a class="button" href="https://github.com/JavlonAbdumannopovv">GitHub</a>
+      <a class="button" href="https://www.linkedin.com/in/javlon-abdumannopov-92b184296/">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Javlon Abdumannopov</footer>
+</main>
+</body>
+</html>
